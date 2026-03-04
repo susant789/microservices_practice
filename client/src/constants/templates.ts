@@ -2,48 +2,47 @@ import { LayoutElement } from "./types";
 
 export const templateStructure: LayoutElement = {
   id: "1",
-  type: "row",
-  styles: [],
+  type: "root",
+  styles: {},
   children: [
-    {
-      id: "2",
-      type: "column",
-      styles: [],
-      children: [
-        {
-          id: "3",
-          type: "heading",
-          styles: [],
-          content: "",
-        },
-      ],
-    },
-    {
-      id: "5",
-      type: "column",
-      styles: [],
-      children: [
-        {
-          id: "6",
-          type: "image",
-          styles: [],
-          alt: "",
-          src: "",
-        },
-      ],
-    },
+    // {
+    //   id: "2",
+    //   type: "row",
+    //   styles: { width: "100%", minHeight: "10%" },
+    //   children: [
+    //     {
+    //       id: "3",
+    //       type: "heading",
+    //       styles: {},
+    //       content: "Hii its the header1",
+    //     },
+    //   ],
+    // },
+    // {
+    //   id: "5",
+    //   type: "row",
+    //   styles: { maxWidth: "100%", minHeight: "10%" },
+    //   children: [
+    //     {
+    //       id: "6",
+    //       type: "heading",
+    //       styles: {},
+    //       content: "Hii its the header2",
+    //     },
+    //   ],
+    // },
   ],
 };
 
 export const components = {
   row: {
     type: "row",
-    styles: [],
+    styles: { width: "100%", minHeight: "10%" },
     children: [],
   },
   column: {
     type: "column",
-    styles: [],
+    styles: { minwidth: "10%", minheight: "10%" },
     children: [],
   },
   heading: {
@@ -52,19 +51,19 @@ export const components = {
     content: "",
   },
   paragraph: {
-    type: "paragraph",
-    styles: [],
+    type: "para",
+    styles: {},
     content: "",
   },
   image: {
     type: "image",
-    styles: [],
+    styles: {},
     src: "",
     alt: "",
   },
   video: {
     type: "video",
-    styles: [],
+    styles: {},
     src: "",
     alt: "",
   },
